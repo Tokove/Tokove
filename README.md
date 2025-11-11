@@ -1,0 +1,1 @@
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=900&duration=2800&color=36BCF7&center=true&vCenter=true&width=700&size=28&lines=Welcome+to+my+github!;print(Hi%2C+I%27m+Tokove))
